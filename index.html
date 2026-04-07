@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Digital Clock</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Bitcount+Prop+Single:wght@100..900&display=swap"
+            rel="stylesheet" />
+        <link href="./clock.css" rel="stylesheet">
+    </head>
+
+    <body>
+        <div class="clock-container">
+            <h1>Digital Clock ⏰</h2>
+            <div class="box-container">
+                <div class="box hour">12
+                </div>
+                <div class="colon">:</div>
+                <div class="box min">12</div>
+                <div class="colon">:</div>
+                <div class="box sec">12</div>
+                <div class="time"></div>
+                <div class="time"></div>
+                <div class="time"></div>
+                <div class="time"></div>
+                <div id="am-pm">PM</div>
+            </div>
+        </div>
+        <div class="button">
+            <button class="button-bright button-dark">🌞/🌑</button>
+        </div>
+
+        <script src="./Clock.js"></script>
+    </body>
+
+</html>
